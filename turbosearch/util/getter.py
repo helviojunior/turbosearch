@@ -293,8 +293,11 @@ class Getter:
             ret_ok = True
         else:
             ret_ok = self.get_uri("%s/" % (directory_info.url), directory_info)
-        for ex in Configuration.extensions:
-            ret_ok = self.get_uri("%s%s" % (directory_info.url, ex), directory_info, False)
+
+        # Set one empty string to get URLs that not math with end /
+        for ex in [""] + Configuration.extensions:
+            r1 = self.get_uri("%s%s" % (directory_info.url, ex), directory_info, False)
+            ret_ok = ret_ok or r1
 
         return ret_ok
         
