@@ -426,5 +426,5 @@ turbosearch -t https://target/api/ \
 
 ---
 
-See also: the **`artex-tor-proxy`** skill (Tor SOCKS proxy + exit-IP capture) and the
+See also: the **`tor-proxy`** skill (Tor SOCKS proxy + exit-IP capture) and the
 **`mcp-matrix`** skill (record the scan as a finding with evidence in Matrix/SecMatrix).
